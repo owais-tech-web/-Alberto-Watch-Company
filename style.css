@@ -1,0 +1,131 @@
+ body {
+            font-family: Arial, sans-serif;
+            background: #f8f7f4;
+            color: #222;
+        }
+
+        .navbar {
+            background: #111;
+        }
+
+        .navbar-brand {
+            color: #d4af37 !important;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .nav-link {
+            color: white !important;
+            margin-left: 15px;
+        }
+
+        .nav-link:hover {
+            color: #d4af37 !important;
+        }
+
+        .hero {
+            background: linear-gradient(#0009, #0009),
+            url("images/pic\ 4.png")
+            center/cover;
+            height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 55px;
+            font-weight: bold;
+        }
+
+        .btn-gold {
+            background: #d4af37;
+            color: #111;
+            padding: 12px 30px;
+            border: none;
+            font-weight: bold;
+        }
+
+        .btn-gold:hover {
+            background: #b89625;
+            color: white;
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 35px;
+        }
+
+        .product-card {
+            border: none;
+            transition: 0.3s;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #0002;
+        }
+
+        .product-card img {
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .price {
+            color: #b89625;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .about {
+            background: #111;
+            color: white;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            height: 100%;
+        }
+
+        .feature-box h5 {
+            color: #b89625;
+            margin-top: 15px;
+        }
+
+        .contact {
+            background: #eae7df;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #d4af37;
+        }
+
+        @media(max-width: 768px) {
+            .hero {
+                height: 420px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+        }
+    
